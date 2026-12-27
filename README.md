@@ -7,13 +7,13 @@ Hi there, welcome! I'm Natália 👋
 
 **Stack & Skills:**
 
-Languages: JavaScript, TypeScript, HTML, CSS  
-Frameworks: React.js, Vue.js, Next.js, Node.js, Remix, Prisma, Express, Fastify, NestJS, Redux  
-Styling & UI: Sass, Tailwind CSS, Styled-components, Bootstrap, Material UI  
-APIs & Integrations: REST APIs, GraphQL  
-Databases: PostgreSQL, MySQL  
-Testing: Jest, React Testing Library  
-Cloud: AWS, Railway, Vercel, Firebase  
-CI/CD: GitHub Actions, Jenkins  
-Monitoring: New Relic  
-Others: Kafka, Git, Docker, VTEX, Shopify, Hydrogen
+Languages: JavaScript, TypeScript, HTML, CSS
+Frameworks & Libraries: React.js, Vue.js, Next.js, Remix, Redux, Node.js, Express, Fastify, NestJS
+Styling & UI: Sass, Tailwind CSS, Styled-components, Bootstrap, Material UI
+APIs & Integrations: REST APIs, GraphQL
+Databases & ORMs: PostgreSQL, MySQL, Prisma
+Testing: Jest, React Testing Library
+Cloud & Hosting: AWS, Railway, Vercel, Firebase
+CI/CD: GitHub Actions, Jenkins
+Monitoring: New Relic
+Tools & Platforms: Kafka, Git, Docker, VTEX, Shopify, Hydrogen

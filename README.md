@@ -2,7 +2,7 @@ Hi there, welcome! I'm Natália 👋
 
 -   💻 I'm a Senior Software Engineer at Grupo Boticário.
 -   🎓 BSc in Software Engineering.
--   👨‍💻 I'm currently working with TypeScript, Node.js, React, Remix and Shopify.
+-   👨‍💻 I'm currently working with TypeScript, Node.js, React, Remix, Shopify and AWS.
 -   🌱 Always looking for personal and professional growth.  
 
 **Stack & Skills:**
@@ -16,4 +16,4 @@ Testing: Jest, React Testing Library
 Cloud: AWS, Railway, Vercel, Firebase  
 CI/CD: GitHub Actions, Jenkins  
 Monitoring: New Relic  
-Others: Git, Docker, VTEX, Shopify, Hydrogen
+Others: Kafka, Git, Docker, VTEX, Shopify, Hydrogen

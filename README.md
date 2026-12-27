@@ -1,11 +1,9 @@
 Hi there, welcome! I'm Natália 👋
 
--   💻 I'm a Frontend Software Engineer at Grupo Boticário.
--   🎓 I'm a Software Engineering graduate.
--   👨‍💻 I'm currently working with TypeScript, Node.js, React and Remix.
--   🌱 Always looking for personal and professional growth.
--   ❤️ Besides programming, I’m passionate about pop culture, classic movies, and romance books!
-  
+-   💻 I'm a Senior Software Engineer at Grupo Boticário.
+-   🎓 BSc in Software Engineering.
+-   👨‍💻 I'm currently working with TypeScript, Node.js, React, Remix and Shopify.
+-   🌱 Always looking for personal and professional growth.  
 
 **Stack & Skills:**
 
